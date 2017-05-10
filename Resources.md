@@ -1,3 +1,9 @@
+## This is a place for links to usefull tutorials and docs.
+
 * http://cdn.cs50.net/2016/fall/seminars/data_analytics/data_analytics.pdf
 * http://robfallows.github.io/2015/12/17/writing-an-oauth-2-handler.html
 * https://ruslanspivak.com/lsbasi-part1/ <- how to write interpreter with JavaScript
+* very simple explenation how OAuth work https://blog.varonis.com/introduction-to-oauth/
+* meteor - how to add user accounts: https://guide.meteor.com/accounts.html
+* meteor - extract info from google account: https://solitonconsulting.com/blog/extracting-google-user-account-properties-in-meteor
+* meteor - file upload example: https://coderwall.com/p/7tpa8w/file-upload-with-meteor-method
