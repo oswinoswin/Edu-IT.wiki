@@ -7,3 +7,4 @@
 * meteor - how to add user accounts: https://guide.meteor.com/accounts.html
 * meteor - extract info from google account: https://solitonconsulting.com/blog/extracting-google-user-account-properties-in-meteor
 * meteor - file upload example: https://coderwall.com/p/7tpa8w/file-upload-with-meteor-method
+* another meteor file upload https://github.com/wesyah234/fileUploadDemo/blob/master/fileUploadDemo.js
