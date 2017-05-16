@@ -8,8 +8,9 @@
 * meteor - extract info from google account: https://solitonconsulting.com/blog/extracting-google-user-account-properties-in-meteor
 * meteor - file upload example: https://coderwall.com/p/7tpa8w/file-upload-with-meteor-method
 * another meteor file upload https://github.com/wesyah234/fileUploadDemo/blob/master/fileUploadDemo.js
-* meteor deployment with zeit (for free): https://medium.com/@purplecones/deploying-a-meteor-app-for-free-using-zeit-now-c183329057c9
 * CodeMirror manual: https://codemirror.net/doc/manual.html
 * CodeMirror package for meteor: https://atmospherejs.com/perak/codemirror
 * Iron Router: https://github.com/iron-meteor/iron-router
 * create simple doc sharing website http://www.skalb.com/2012/04/16/creating-a-document-sharing-site-with-meteor-js/
+* meteor 1.4 deployment on heroku: https://medium.com/@gge/deploy-a-meteor-1-3-application-to-heroku-cda1f68ca20a
+* add mongo to heroku deployment: https://medium.com/@leonardykris/how-to-run-a-meteor-js-application-on-heroku-in-10-steps-7aceb12de234 
