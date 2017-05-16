@@ -1,4 +1,4 @@
-## This is a place for links to usefull tutorials and docs.
+## This is a place for links to useful tutorials and docs.
 
 * http://cdn.cs50.net/2016/fall/seminars/data_analytics/data_analytics.pdf
 * http://robfallows.github.io/2015/12/17/writing-an-oauth-2-handler.html
@@ -8,3 +8,4 @@
 * meteor - extract info from google account: https://solitonconsulting.com/blog/extracting-google-user-account-properties-in-meteor
 * meteor - file upload example: https://coderwall.com/p/7tpa8w/file-upload-with-meteor-method
 * another meteor file upload https://github.com/wesyah234/fileUploadDemo/blob/master/fileUploadDemo.js
+* meteor deployment with zeit (for free): https://medium.com/@purplecones/deploying-a-meteor-app-for-free-using-zeit-now-c183329057c9
