@@ -11,3 +11,4 @@
 * meteor deployment with zeit (for free): https://medium.com/@purplecones/deploying-a-meteor-app-for-free-using-zeit-now-c183329057c9
 * CodeMirror manual: https://codemirror.net/doc/manual.html
 * Iron Router: https://github.com/iron-meteor/iron-router
+* create simple docsharing website http://www.skalb.com/2012/04/16/creating-a-document-sharing-site-with-meteor-js/
