@@ -9,3 +9,4 @@
 * meteor - file upload example: https://coderwall.com/p/7tpa8w/file-upload-with-meteor-method
 * another meteor file upload https://github.com/wesyah234/fileUploadDemo/blob/master/fileUploadDemo.js
 * meteor deployment with zeit (for free): https://medium.com/@purplecones/deploying-a-meteor-app-for-free-using-zeit-now-c183329057c9
+* CodeMirror manual: https://codemirror.net/doc/manual.html
