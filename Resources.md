@@ -14,3 +14,4 @@
 * create simple doc sharing website http://www.skalb.com/2012/04/16/creating-a-document-sharing-site-with-meteor-js/
 * meteor 1.4 deployment on heroku: https://medium.com/@gge/deploy-a-meteor-1-3-application-to-heroku-cda1f68ca20a
 * add mongo to heroku deployment: https://medium.com/@leonardykris/how-to-run-a-meteor-js-application-on-heroku-in-10-steps-7aceb12de234 
+* fancy editor tutorial https://themeteorchef.com/tutorials/building-a-markdown-editor
