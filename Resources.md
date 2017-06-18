@@ -19,3 +19,5 @@
 * and another about this on meteor forums: https://forums.meteor.com/t/how-to-use-meteor-to-make-a-collaborative-notepad/18320
 * meteor package for collaborative editing: https://github.com/prosemeteor/prosemirror
 * sharejs for meteor: https://atmospherejs.com/mizzao/sharejs
+* online collaborative editor with pusher: https://blog.pusher.com/build-collaborative-text-editor-javascript/
+* pusher package for meteor: https://atmospherejs.com/zacharynevin/meteor-pusher
