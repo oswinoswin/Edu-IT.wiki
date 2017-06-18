@@ -15,3 +15,7 @@
 * meteor 1.4 deployment on heroku: https://medium.com/@gge/deploy-a-meteor-1-3-application-to-heroku-cda1f68ca20a
 * add mongo to heroku deployment: https://medium.com/@leonardykris/how-to-run-a-meteor-js-application-on-heroku-in-10-steps-7aceb12de234 
 * fancy editor tutorial https://themeteorchef.com/tutorials/building-a-markdown-editor
+* discussion about collaborative editing: https://forums.meteor.com/t/wysiwyg-editors-and-collaborative-edit-safety/13263/3
+* and another about this on meteor forums: https://forums.meteor.com/t/how-to-use-meteor-to-make-a-collaborative-notepad/18320
+* meteor package for collaborative editing: https://github.com/prosemeteor/prosemirror
+* sharejs for meteor: https://atmospherejs.com/mizzao/sharejs
