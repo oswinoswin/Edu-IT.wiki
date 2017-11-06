@@ -21,3 +21,10 @@
 * sharejs for meteor: https://atmospherejs.com/mizzao/sharejs
 * online collaborative editor with pusher: https://blog.pusher.com/build-collaborative-text-editor-javascript/
 * pusher package for meteor: https://atmospherejs.com/zacharynevin/meteor-pusher
+
+
+Adding jupyter notebook to project:
+*http://ipywidgets.readthedocs.io/en/stable/embedding.html
+*https://stackoverflow.com/questions/33453181/is-it-possible-to-embed-an-interactive-ipython-notebook-in-my-website-blog
+*https://github.com/oreillymedia/thebe
+*https://github.com/jupyter/tmpnb
